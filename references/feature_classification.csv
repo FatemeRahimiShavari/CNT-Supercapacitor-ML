@@ -1,0 +1,14 @@
+Feature,Category,Priority
+Specific Surface Area,Porosity,Primary
+Pore Volume,Porosity,Primary
+Average Pore Diameter,Porosity,Primary
+CNT Diameter,Intrinsic Structure,Primary
+CNT Length,Intrinsic Structure,Secondary
+Number of Walls,Intrinsic Structure,Secondary
+Defect Density,Structural Quality,Optional
+Graphitization Degree,Structural Quality,Optional
+Oxygen Content,Surface Chemistry,Contextual
+Electrical Conductivity,Electrical Property,Contextual
+Electrolyte Type,Testing Condition,Control
+Current Density,Testing Condition,Control
+Binder Content,Electrode Fabrication,Control
